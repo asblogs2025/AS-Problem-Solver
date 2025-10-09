@@ -1,0 +1,5 @@
+{
+  "name": "AS Problem Solver",
+  "description": "A dynamic and intelligent calculator that adapts to different scientific modes (Math, Physics, Statistics). It features a formula book, calculation history, variable storage, and an AI assistant powered by the Gemini API to serve as both a calculation aid and a learning resource.",
+  "requestFramePermissions": []
+}
